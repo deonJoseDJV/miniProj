@@ -1,0 +1,5 @@
+
+Predictive Maintenance Report
+-----------------------------
+Vehicles flagged: 10
+Most common issue: Low
